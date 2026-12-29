@@ -6,6 +6,7 @@
 
 I build practical conversational experiences and connect them to the systems behind them — APIs, webhooks, messaging platforms, and backend services.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-soumyasitak.dev-111111?style=for-the-badge&logo=astro&logoColor=white)](https://soumyasitak.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/soumyasitak/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/soumya-sitak)
 
@@ -66,30 +67,45 @@ I enjoy connecting the pieces: a useful conversation, a reliable API, and a syst
 
 ## 🚀 Featured Projects
 
-### [Employee Management System](https://github.com/soumya-sitak/employee-management-system)
-A full-stack employee management application with a React frontend, Node.js REST API, and PostgreSQL. Includes Docker, Kubernetes, Helm, Jenkins CI/CD, and Prometheus/Grafana monitoring.
+### [Cleen Street](https://github.com/soumya-sitak/clean-street) *(TuteDude Buildathon — CityFix)*
+A civic cleanliness and waste-reporting platform connecting citizens, street cleaners, and city admins around a closed loop: **Report it → Clean it → Verify it** — with GPS tagging, before/after cleanup photos, role-based dashboards, and live status tracking.
 
-**Focus:** Full-stack development · Containers · Kubernetes · CI/CD · Observability
+**Focus:** React · Redux Toolkit · Tailwind CSS · Node.js · Express · SQLite · JWT  
+**Links:** [Live Demo](https://cleanstreet.soumyasitak.dev) · [Write-up](https://soumyasitak.dev/blog/cleen-street-buildathon)
 
 ### [WhatsApp Ticket Bot](https://github.com/soumya-sitak/WhatsApp-ticket-bot)
-A multi-account WhatsApp group bot that turns `/raise` issue reports into email tickets. Uses isolated Docker services and sessions for each WhatsApp account, with AI-assisted summaries and ticket history.
+A multi-account WhatsApp group bot that turns `/raise` issue reports into clean, AI-summarized email tickets. Runs isolated Docker services and persistent sessions per WhatsApp account with attachment support and ticket history.
 
-**Focus:** Node.js · WhatsApp automation · Docker Compose · API/service integration
+**Focus:** Node.js · `whatsapp-web.js` · Docker Compose · AI Summarization · Nodemailer  
+**Links:** [Live Demo](https://whatsappticket.soumyasitak.dev) · [Write-up](https://soumyasitak.dev/blog/whatsapp-ticket-bot)
 
-### [Java-Compatible AES-GCM API](https://github.com/soumya-sitak/java-compatible-aes-gcm-api)
-A FastAPI service that encrypts and decrypts UTF-8 text using an AES-GCM payload format designed to interoperate with a Java implementation.
+### [Centralized Monitoring Hub](https://status.soumyasitak.dev/status/home)
+A zero-cost, unified monitoring system for servers and apps hosted on Oracle Cloud Free Tier using Beszel, Uptime Kuma, Docker, and Cloudflare Tunnel — exposing zero open ports to the internet.
 
-**Focus:** Python · FastAPI · Cryptography · API design · Java interoperability
+**Focus:** Beszel · Uptime Kuma · Docker · Oracle Cloud · Cloudflare Tunnel  
+**Links:** [Live Status](https://status.soumyasitak.dev/status/home) · [Write-up](https://soumyasitak.dev/blog/centralized-monitoring)
 
 ### [Friend Monitor](https://github.com/soumya-sitak/friend-monitor)
-A mutual-consent Android and backend project for paired users to share selected live status and telemetry through a self-hosted service.
+A privacy-first, mutual-consent Android app and self-hosted backend for paired users to share live location, battery status, notifications, and media with AES-GCM encryption — no Firebase or third-party clouds.
 
-**Focus:** Kotlin · Jetpack Compose · Node.js · PostgreSQL · WebSockets · Docker
+**Focus:** Kotlin · Jetpack Compose · Node.js · Express · PostgreSQL · MinIO · WebSockets · Docker  
+**Links:** [Interactive Demo](https://friendmonitor.soumyasitak.dev)
 
-### [IP Sweep](https://github.com/soumya-sitak/ip-sweep)
-A small Bash utility that checks a `/24` network range for hosts responding to ICMP ping. Intended for networks you own or are authorized to test.
+### [Employee Management System](https://github.com/soumya-sitak/employee-management-system)
+A cloud-native full-stack employee management application with a React frontend, Node.js REST API, and PostgreSQL. Includes Docker, Kubernetes, Helm, Jenkins CI/CD, and Prometheus/Grafana monitoring.
 
-**Focus:** Bash · Linux · Networking
+**Focus:** React · Node.js · PostgreSQL · Docker · Kubernetes · Helm · Jenkins · Prometheus & Grafana
+
+### [Java-Compatible AES-GCM API](https://github.com/soumya-sitak/java-compatible-aes-gcm-api)
+A FastAPI service that encrypts and decrypts UTF-8 text using an AES-GCM payload format (`Base64URL(IV):Base64URL(ciphertext + tag)`) designed to interoperate with a Java implementation.
+
+**Focus:** Python · FastAPI · AES-GCM Cryptography · API design · Java interoperability
+
+### [soumyasitak.dev](https://github.com/soumya-sitak/soumyasitak-site)
+My personal portfolio, blog, and digital garden built with Astro and hosted on Cloudflare — featuring project showcases, technical write-ups, an interactive command palette, and hero chat.
+
+**Focus:** Astro · Cloudflare · Portfolio · Technical Writing  
+**Links:** [Live Site](https://soumyasitak.dev)
 
 ## 📚 Currently Exploring
 
@@ -100,6 +116,7 @@ A small Bash utility that checks a `/24` network range for hosts responding to I
 
 ## 🤝 Connect
 
+- **Portfolio:** [soumyasitak.dev](https://soumyasitak.dev)
 - **LinkedIn:** [soumyasitak](https://www.linkedin.com/in/soumyasitak/)
 - **GitHub:** [@soumya-sitak](https://github.com/soumya-sitak)
 
