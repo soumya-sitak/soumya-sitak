@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <radialGradient id="heroGlow" cx="22%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0f766e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07090d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlowRight" cx="85%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07090d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111923"/>
+      <stop offset="100%" stop-color="#0b1017"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="45%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="2" y="2" width="1196" height="316" rx="22" fill="#07090d" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="316" rx="22" fill="url(#heroGlow)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="22" fill="url(#heroGlowRight)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <path d="M0 80H1200 M0 160H1200 M0 240H1200"/>
+    <path d="M150 0V320 M300 0V320 M450 0V320 M600 0V320 M750 0V320 M900 0V320 M1050 0V320"/>
+  </g>
+
+  <!-- Top left status pill -->
+  <rect x="56" y="42" width="372" height="30" rx="15" fill="#0f766e" fill-opacity="0.22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+  <circle cx="76" cy="57" r="4.5" fill="#34d399"/>
+  <text x="90" y="61" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">BENGALURU, IN · CONVERSATIONAL AI</text>
+
+  <!-- Main Heading -->
+  <text x="56" y="132" fill="#eef1f5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="50" font-weight="800" letter-spacing="-1">Soumya Sitak Nayak</text>
+
+  <!-- Tagline -->
+  <text x="56" y="168" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="500">Software Engineer · Conversational AI &amp; Systems</text>
+  <text x="56" y="194" fill="#8f9aa8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="400">Turning messy real-world workflows into reliable production software.</text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="210" width="520" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <!-- Focus Pills -->
+  <rect x="56" y="226" width="142" height="30" rx="10" fill="#111923" stroke="#2dd4bf" stroke-opacity="0.32"/>
+  <text x="127" y="246" text-anchor="middle" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, monospace" font-size="12">WhatsApp &amp; Voice</text>
+
+  <rect x="208" y="226" width="136" height="30" rx="10" fill="#111923" stroke="#2dd4bf" stroke-opacity="0.32"/>
+  <text x="276" y="246" text-anchor="middle" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, monospace" font-size="12">APIs &amp; Webhooks</text>
+
+  <rect x="354" y="226" width="132" height="30" rx="10" fill="#111923" stroke="#2dd4bf" stroke-opacity="0.32"/>
+  <text x="420" y="246" text-anchor="middle" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, monospace" font-size="12">Python · Node</text>
+
+  <rect x="496" y="226" width="136" height="30" rx="10" fill="#111923" stroke="#2dd4bf" stroke-opacity="0.32"/>
+  <text x="564" y="246" text-anchor="middle" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, monospace" font-size="12">Docker · Cloud</text>
+
+  <!-- Right-side Pipeline Graphic -->
+  <rect x="760" y="48" width="384" height="224" rx="18" fill="url(#cardBg)" stroke="#2dd4bf" stroke-opacity="0.28"/>
+  <text x="786" y="76" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.4">SYSTEMS I SHIP</text>
+
+  <!-- Node 1 -->
+  <rect x="786" y="96" width="102" height="106" rx="12" fill="#151c26" stroke="#2dd4bf" stroke-opacity="0.35"/>
+  <circle cx="837" cy="128" r="14" fill="#0f766e" fill-opacity="0.32" stroke="#5eead4" stroke-width="1.5"/>
+  <path d="M830 128 H844 M837 121 V135" stroke="#5eead4" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="837" y="164" text-anchor="middle" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Channels</text>
+  <text x="837" y="182" text-anchor="middle" fill="#8f9aa8" font-family="SFMono-Regular, Consolas, monospace" font-size="10">WA · RCS · Voice</text>
+
+  <!-- Connector 1 -->
+  <path d="M891 149 H908" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Node 2 -->
+  <rect x="911" y="96" width="102" height="106" rx="12" fill="#151c26" stroke="#5eead4" stroke-opacity="0.6"/>
+  <circle cx="962" cy="128" r="14" fill="#0f766e" fill-opacity="0.4" stroke="#5eead4" stroke-width="1.5"/>
+  <circle cx="962" cy="128" r="4.5" fill="#5eead4"/>
+  <text x="962" y="164" text-anchor="middle" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Backend &amp; AI</text>
+  <text x="962" y="182" text-anchor="middle" fill="#8f9aa8" font-family="SFMono-Regular, Consolas, monospace" font-size="10">REST · NLP · LLM</text>
+
+  <!-- Connector 2 -->
+  <path d="M1016 149 H1033" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Node 3 -->
+  <rect x="1036" y="96" width="82" height="106" rx="12" fill="#151c26" stroke="#34d399" stroke-opacity="0.5"/>
+  <circle cx="1077" cy="128" r="14" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="1.5"/>
+  <path d="M1071 128 L1075 132 L1084 123" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1077" y="164" text-anchor="middle" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Prod</text>
+  <text x="1077" y="182" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, monospace" font-size="10">UPTIME</text>
+
+  <!-- Card Footer line -->
+  <text x="786" y="246" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="11">$ curl -s https://soumyasitak.dev</text>
+  <text x="1118" y="246" text-anchor="end" fill="#34d399" font-family="SFMono-Regular, Consolas, monospace" font-size="11">200 OK</text>
+
+  <!-- Bottom left website label -->
+  <text x="56" y="284" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="12">soumyasitak.dev  ·  github.com/soumya-sitak</text>
+</svg>
