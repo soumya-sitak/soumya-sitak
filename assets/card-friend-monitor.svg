@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="fmGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#0f766e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07090d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111923"/>
+      <stop offset="100%" stop-color="#0b1017"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="#07090d"/>
+  <rect width="1200" height="675" fill="url(#fmGlow)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 135H1200 M0 270H1200 M0 405H1200 M0 540H1200"/>
+    <path d="M200 0V675 M400 0V675 M600 0V675 M800 0V675 M1000 0V675"/>
+  </g>
+
+  <!-- Left: Android App Card -->
+  <rect x="115" y="155" width="260" height="345" rx="28" fill="url(#box)" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="200" y="173" width="90" height="6" rx="3" fill="#1e293b"/>
+  <text x="145" y="216" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" letter-spacing="1">ANDROID · KOTLIN</text>
+
+  <!-- Map mini box -->
+  <rect x="145" y="232" width="200" height="96" rx="12" fill="#151c26" stroke="#2dd4bf" stroke-opacity="0.25"/>
+  <path d="M165 305 Q215 245 265 280 T325 255" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="195" cy="285" r="7" fill="#5eead4"/>
+  <circle cx="305" cy="264" r="7" fill="#34d399"/>
+
+  <rect x="145" y="346" width="200" height="44" rx="10" fill="#151c26"/>
+  <text x="245" y="373" text-anchor="middle" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Live Location · 1:1 Paired</text>
+
+  <rect x="145" y="402" width="94" height="40" rx="10" fill="#151c26"/>
+  <text x="192" y="427" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, monospace" font-size="12">BAT 84%</text>
+
+  <rect x="251" y="402" width="94" height="40" rx="10" fill="#151c26"/>
+  <text x="298" y="427" text-anchor="middle" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="12">LIVE WS</text>
+
+  <text x="245" y="476" text-anchor="middle" fill="#8f9aa8" font-family="system-ui, sans-serif" font-size="12.5">Jetpack Compose UI</text>
+
+  <!-- Connector 1 -->
+  <path d="M390 328 H465" stroke="#2dd4bf" stroke-width="3" stroke-dasharray="7 5"/>
+  <polygon points="469,328 457,321 457,335" fill="#5eead4"/>
+
+  <!-- Center: Security & Consent -->
+  <rect x="478" y="200" width="244" height="255" rx="22" fill="url(#box)" stroke="#5eead4" stroke-opacity="0.65"/>
+  <circle cx="600" cy="268" r="34" fill="#0f766e" fill-opacity="0.28" stroke="#5eead4" stroke-width="2"/>
+  <path d="M600 247 L618 255 V270 C618 282 610 291 600 295 C590 291 582 282 582 270 V255 Z" fill="#5eead4" fill-opacity="0.25" stroke="#5eead4" stroke-width="2"/>
+  <path d="M593 271 L598 276 L608 265" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="336" text-anchor="middle" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="19" font-weight="700">E2E Encrypted</text>
+  <text x="600" y="366" text-anchor="middle" fill="#8f9aa8" font-family="system-ui, sans-serif" font-size="13.5">Mutual-consent pairing</text>
+  <text x="600" y="388" text-anchor="middle" fill="#8f9aa8" font-family="system-ui, sans-serif" font-size="13.5">AES-GCM · JWT Auth</text>
+  <rect x="506" y="408" width="188" height="26" rx="13" fill="#10b981" fill-opacity="0.18"/>
+  <text x="600" y="425" text-anchor="middle" fill="#6ee7b7" font-family="SFMono-Regular, Consolas, monospace" font-size="11">NO THIRD-PARTY CLOUD</text>
+
+  <!-- Connector 2 -->
+  <path d="M735 328 H810" stroke="#2dd4bf" stroke-width="3" stroke-dasharray="7 5"/>
+  <polygon points="814,328 802,321 802,335" fill="#5eead4"/>
+
+  <!-- Right: Self-Hosted Stack -->
+  <rect x="825" y="160" width="265" height="335" rx="20" fill="url(#box)" stroke="#2dd4bf" stroke-opacity="0.35"/>
+  <text x="855" y="200" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700">SELF-HOSTED API</text>
+
+  <rect x="855" y="222" width="205" height="52" rx="10" fill="#151c26" stroke="#2dd4bf" stroke-opacity="0.25"/>
+  <text x="875" y="253" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600">Node.js + Express</text>
+
+  <rect x="855" y="286" width="205" height="52" rx="10" fill="#151c26" stroke="#2dd4bf" stroke-opacity="0.25"/>
+  <text x="875" y="317" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600">WebSocket (/live)</text>
+
+  <rect x="855" y="350" width="205" height="52" rx="10" fill="#151c26" stroke="#2dd4bf" stroke-opacity="0.25"/>
+  <text x="875" y="381" fill="#eef1f5" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600">PostgreSQL + MinIO</text>
+
+  <rect x="855" y="422" width="144" height="30" rx="15" fill="#0f766e" fill-opacity="0.28" stroke="#2dd4bf" stroke-opacity="0.45"/>
+  <text x="927" y="441" text-anchor="middle" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5">DOCKER COMPOSE</text>
+
+  <text x="600" y="575" text-anchor="middle" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="16" letter-spacing="2">FRIEND MONITOR · PRIVACY-FIRST ANDROID + API</text>
+</svg>

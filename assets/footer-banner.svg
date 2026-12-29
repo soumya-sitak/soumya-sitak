@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" fill="none">
+  <defs>
+    <radialGradient id="footGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#07090d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="112" rx="18" fill="#07090d" stroke="#1e293b" stroke-width="1"/>
+  <rect x="2" y="2" width="1196" height="112" rx="18" fill="url(#footGlow)"/>
+  <rect x="160" y="2" width="880" height="2" fill="url(#topLine)"/>
+
+  <text x="600" y="52" text-anchor="middle" fill="#eef1f5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Building useful conversations, one reliable integration at a time.</text>
+  <text x="600" y="82" text-anchor="middle" fill="#5eead4" font-family="SFMono-Regular, Consolas, monospace" font-size="12.5" letter-spacing="1.4">SOUMYASITAK.DEV  ·  OPEN TO COLLABORATION  ·  BENGALURU, INDIA</text>
+</svg>
